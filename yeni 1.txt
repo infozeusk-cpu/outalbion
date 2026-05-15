@@ -1,0 +1,12 @@
+Düzenlememiz gereken şeyleri madde madde sıralıcam sende dosyalarda düzenlenmesi gerekenleri ve eklenmesi gerekenleri ekle veya düzenle sonra sadece eklediğin veya düzenlediklerini bana at lütfen.
+1.kullanıcı ve admin panelindeki etkinlik oluşturma aynı olsun silah ekle olsun fakat katagori kısmındaki silahlar bölümü olmasın yeni silahlar ekleyemesinler admin panelinden oluşturduğumuz silahları seçebilsinler etkinlik oluşturma sırasında.
+2.kullanıcı panelinde etkinlik oluşturulamıyor onu düzenle lütfen.
+3.kullanıcı kendi sunucusunda yetkisi var ise yetki kodu oluşturarak başka bir hesaba kod sayeside etkinlik oluşturması için yetki verebilsin.
+4.etkinlik oluşturmada tiar yerini kaldır.
+5.etkinlik oluşturma sırasında silah ekleyip ararken katagori kısmını veya silah ismini yazdığımızda otomatik gözüksün ve seçelim.
+6.kullanıcı hesap bölümünde hesap bilgilerini güncelleme bölümü de olsun.
+7.sitede hesap oluşturduktan sonra discord sunucu ekleme bölümü yap sonrasında sunucuyla entegre et öyle yetki sahibi olsun kullanıcı id siyle değil.
+8.web tasarımı kötü olmuş sağ taraf çok boş genişlet ve tasarımı değiştir daha modern ve şık bir tasarım yap yaratıcılığına bırakıyorum.
+9.discord içi /yardım kısmı yap ve rehber tadında sitenin mantığını anlat güzel bir tablo şeklinde web'e yönlendir.
+10.web de hem admin hem de kullanıcı panellerinde sunuculara mesaj gönderme sunucuyu görme bölümü yap. çok detaylı olsun ama.
+11.şablonlar kısmını geliştir sorunlu çalışmıyor. hazırladığımız etkinliği tekrar uğraşmadan gönderebilmemiz için hazırladığımız etkinliği kaydedebilelim.
